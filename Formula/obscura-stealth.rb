@@ -1,8 +1,8 @@
 class ObscuraStealth < Formula
   desc "Headless browser for AI agents and web scraping"
   homepage "https://github.com/h4ckf0r0day/obscura"
-  url "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-macos-stealth.tar.gz"
-  sha256 "6b45f77a990d68713b5bbc3b36e0e2624cd5b67db8e3f7374b63983e58be0f75"
+  url "https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-aarch64-macos-stealth.tar.gz"
+  sha256 "b1c2d6c0015020f18c755df8d26cd2cf6f1daa58b3d64a1a0913057122c585f5"
   license "Apache-2.0"
 
   livecheck do
